@@ -33,7 +33,7 @@ function measure(n, unit, name, scale) {
 
 /* ---- pages ---- */
 const pageNo = r => 4 + 2 * recipes.indexOf(r);
-const thumb = r => r.photo ? `<img src="${esc(r.photo.replace('.webp', '-small.webp'))}" alt="">` : r.art ? `<img class="drawn" src="${esc(r.art)}" alt="">` : '<img class="drawn" src="art/heart.svg" alt="">';
+const thumb = r => r.photo ? `<img src="${esc(r.photo.replace('.webp', '-small.webp'))}" alt="">` : '<img class="drawn" src="art/heart.svg" alt="">';
 const rule = '<img class="rule" src="art/divider.webp" alt="">';
 const spread = (left, right, n) => `<div class="pg left"><div class="in">${left}</div>${n ? `<span class="no">${n}</span>` : ''}</div><div class="pg right"><div class="in">${right}</div>${n ? `<span class="no">${n + 1}</span>` : ''}</div>`;
 
@@ -42,7 +42,7 @@ function cover() {
   return `<header class="cover"><img class="garland" src="art/garland.webp" alt="" width="1440" height="348">
     <div class="words"><h1>${esc(first)} <span>${esc(rest.join(' '))}</span></h1>${rule}<p>${esc(book.tagline)}</p>
       <a class="btn" href="#contents">Open the cookbook</a><p class="by">${esc(book.by)}</p></div>
-    <div class="pile"><img src="art/cookies.webp" alt="Chocolate chip, chocolate crackle, raspberry thumbprint, buckeye, sugar cookie and meringue"></div></header>`;
+    <div class="pile"><figure><img src="${esc(book.cover.photo)}" alt="A box packed with homemade Christmas cookies and candies" width="900" height="900">${credit(book.cover)}</figure></div></header>`;
 }
 function matches(r) {
   const text = [r.title, r.line, r.snippet, ...(r.ingredients || []).map(i => i[2] || '')].join(' ').toLowerCase();
@@ -69,9 +69,10 @@ function contents() {
       <fieldset><legend>Leave out recipes with</legend><div class="chips">${allergens.map(a => `<label><input type="checkbox" name="without" value="${esc(a)}" ${filters.without.has(a) ? 'checked' : ''}><span>${esc(a)}</span></label>`).join('')}</div></fieldset>
       </div><p class="more"><a href="#suggest">Suggest a recipe for a future box</a></p>`, 2);
 }
+const credit = ({ credit: c, similar }) => c ? `<figcaption>${similar ? 'A similar treat. ' : ''}<a href="${esc(c.url)}">Photo by ${esc(c.by)}</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped and toned</figcaption>` : '';
 function picture(r) {
-  if (r.photo) return `<figure><img src="${esc(r.photo)}" alt="${esc(r.title)}" width="960" height="720">${r.credit ? `<figcaption><a href="${esc(r.credit.url)}">Photo by ${esc(r.credit.by)}</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped and toned</figcaption>` : ''}</figure>`;
-  return `<figure class="drawn"><img src="${esc(r.art || 'art/heart.svg')}" alt=""></figure>`;
+  if (r.photo) return `<figure><img src="${esc(r.photo)}" alt="${esc(r.title)}" width="960" height="720">${credit(r)}</figure>`;
+  return `<figure class="drawn"><img src="art/heart.svg" alt=""></figure>`;
 }
 function recipe(r) {
   if (r.soon) return spread(`${picture(r)}<h1>${esc(r.title)}</h1>`, `<div class="mid soon"><h2>Recipe coming soon</h2>${rule}<p>This one is in the box, but the recipe is still on its way to the book. Check back in a few days with the same code.</p></div>`, pageNo(r));
@@ -151,6 +152,44 @@ async function suggest(e) {
   button.disabled = false;
 }
 
+/* ---- fitting a spread to the screen ---- */
+// On a computer, shrink the words a little when that lets the whole spread show without scrolling.
+function fit() {
+  const el = app.querySelector(':scope > .sheet'); if (!el) return;
+  unfit(el);
+  if (innerWidth < 900) return;
+  const room = innerHeight - nav.offsetHeight;
+  const shrink = least => {
+    for (let z = 1; z >= least; z -= .04) {
+      el.style.setProperty('--z', z.toFixed(2));
+      if (el.offsetHeight <= room) return true;
+    }
+  };
+  if (shrink(.8)) return;
+  // A long recipe gets a smaller photo, with its ingredients moved under it.
+  const list = el.querySelector('.right .ing')?.closest('section');
+  if (list) { el.classList.add('long'); el.querySelector('.left .in').append(list); }
+  if (!shrink(.72)) el.style.setProperty('--z', '.84');
+}
+function unfit(el) {
+  el.style.removeProperty('--z');
+  if (!el.classList.contains('long')) return;
+  el.classList.remove('long');
+  el.querySelector('.right .in').prepend(el.querySelector('.left .ing').closest('section'));
+}
+addEventListener('beforeprint', () => { const el = app.querySelector(':scope > .sheet'); if (el) unfit(el); });
+addEventListener('afterprint', fit);
+
+/* ---- jumping to a page number ---- */
+const lastPage = () => 5 + 2 * recipes.length;
+const pageAt = n => pages[n <= 1 ? 0 : n <= 3 ? 1 : Math.min(pages.length - 1, Math.floor(n / 2))];
+nav.addEventListener('submit', e => {
+  e.preventDefault();
+  const n = parseInt(e.target.page.value, 10);
+  e.target.page.blur(); e.target.reset();
+  if (n >= 0) location.hash = pageAt(n).id;
+});
+
 /* ---- turning the page ---- */
 function copy(el) {
   const c = el.cloneNode(true);
@@ -195,7 +234,9 @@ function show() {
   old ? old.replaceWith(el) : app.append(el);
   at = to; scrollTo(0, 0);
   document.title = page.id === 'cover' ? book.title : `${page.title} · ${book.title}`;
-  nav.innerHTML = `<a ${to ? `href="#${esc(pages[to - 1].id)}"` : 'aria-disabled="true"'} rel="prev">Back</a><a href="#contents">Contents</a><a ${to < pages.length - 1 ? `href="#${esc(pages[to + 1].id)}"` : 'aria-disabled="true"'} rel="next">Turn page</a>`;
+  nav.innerHTML = `<a ${to ? `href="#${esc(pages[to - 1].id)}"` : 'aria-disabled="true"'} rel="prev">Back</a><a href="#contents">Contents</a><a ${to < pages.length - 1 ? `href="#${esc(pages[to + 1].id)}"` : 'aria-disabled="true"'} rel="next">Turn page</a>
+    <form><label for="page"><i>Go to </i>page</label><input id="page" name="page" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off" required placeholder="${to < 1 ? 1 : to < 2 ? 2 : 2 * to}"><span>of ${lastPage()}</span><button>Go</button></form>`;
+  fit();
   if (!first && el.animate && !matchMedia('(prefers-reduced-motion:reduce)').matches) turnPage(old, el, forward, scrolled);
 }
 const step = n => { const p = pages[at + n]; if (p) location.hash = p.id; };
@@ -216,6 +257,6 @@ fetch('recipes.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; ret
   pages = [{ id: 'cover', draw: cover }, { id: 'contents', title: 'Contents', draw: contents },
     ...recipes.map(r => ({ id: r.id, title: r.title, recipe: r, draw: () => recipe(r) })),
     { id: 'suggest', title: 'Suggest a recipe', draw: suggestPage }];
-  addEventListener('hashchange', show); show();
+  addEventListener('hashchange', show); addEventListener('resize', fit); show(); document.fonts?.ready.then(fit);
 }).catch(() => { app.innerHTML = '<p class="msg">The recipes did not load. Check your connection and refresh the page.</p>'; });
 }

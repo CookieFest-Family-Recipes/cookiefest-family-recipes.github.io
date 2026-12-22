@@ -5,7 +5,14 @@
   "by": "With love, Jay and family",
   "year": 2026,
   "note": "",
-  "suggestKey": ""
+  "suggestKey": "",
+  "cover": {
+   "photo": "photos/cover.webp",
+   "credit": {
+    "by": "Ruth Hartnup",
+    "url": "https://www.flickr.com/photos/ruthanddave/6522804345"
+   }
+  }
  },
  "recipes": [
   {
@@ -15,7 +22,6 @@
    "years": [
     2026
    ],
-   "art": "art/raspberry-thumbprint.webp",
    "line": "Cream cheese dough with a jam center",
    "snippet": "All the good parts of raspberry cheesecake, small enough to eat in two bites. Cream cheese goes right into the dough, so it bakes up soft and a little tangy, and a spoonful of raspberry preserves fills the middle.",
    "tip": "They are very soft when they come out of the oven, so give them the full 10 minutes before you move them.",
@@ -93,7 +99,6 @@
    "years": [
     2026
    ],
-   "art": "art/chocolate-crackle.webp",
    "line": "Fudgy, with a powdered sugar crust",
    "snippet": "These look like little snowy mountains and taste close to a brownie. The dough is rolled in granulated sugar, then powdered sugar, and as it spreads in the oven the white coat cracks open to show the dark chocolate underneath.",
    "tip": "Keep your hands wet while you roll. The dough is very sticky.",
@@ -201,7 +206,6 @@
    "years": [
     2026
    ],
-   "art": "art/peanut-butter-blossom.webp",
    "line": "A chocolate kiss pressed in while warm",
    "snippet": "The one that disappears first from any cookie tray. A soft peanut butter cookie comes out of the oven and gets a chocolate kiss pressed into the middle while it is still warm. Roll the dough in sprinkles first if you want them dressed up.",
    "tip": "Unwrap the kisses before the cookies go in. You press them in 1 minute after baking.",
@@ -311,7 +315,6 @@
    "years": [
     2026
    ],
-   "art": "art/chocolate-chip.webp",
    "line": "With vanilla pudding mix in the dough",
    "snippet": "The classic, with one small trick: a package of vanilla pudding mix creamed in with the butter and sugar, which helps keep the cookies soft. Use 12 ounces of chips for a balanced cookie, or all 18 if you are here for the chocolate.",
    "tip": "",
@@ -398,7 +401,6 @@
    "years": [
     2026
    ],
-   "art": "art/red-velvet.webp",
    "line": "Dipped in white chocolate snow",
    "snippet": "Think of red velvet cake in cookie form: soft in the middle, a hint of cocoa, and that deep holiday red. One edge gets dipped in white chocolate so each cookie looks like it was left out in the snow. The snow cap and sprinkles are optional, but they are the best part.",
    "tip": "For a chewy center, flatten the cookies with the back of a spatula while they are still warm.",
@@ -500,7 +502,12 @@
      "heading": "White chocolate snow cap"
     },
     "Melt the white chocolate and stir until smooth. Dip about a third of each fully cooled cookie into it. Add sprinkles along the edges if you like."
-   ]
+   ],
+   "photo": "photos/red-velvet-sugar-cookies.webp",
+   "credit": {
+    "by": "Jamie Pearson",
+    "url": "https://www.flickr.com/photos/jamiejamison/5788162651"
+   }
   },
   {
    "id": "peanut-butter-sandwich-cookies",
@@ -509,7 +516,6 @@
    "years": [
     2026
    ],
-   "art": "art/peanut-butter-sandwich.webp",
    "line": "Two cookies, peanut butter cream between",
    "snippet": "Peanut butter on peanut butter. Two soft cookies hold a creamy filling that sits somewhere between frosting and spread. They are rich, so one goes a long way, at least in theory.",
    "tip": "",
@@ -627,7 +633,12 @@
     "Beat the butter and peanut butter on medium until combined, about 1 minute. Beat in the powdered sugar.",
     "Add the milk and salt and beat until smooth and spreadable.",
     "Once the cookies are fully cool, spread or pipe a heaping teaspoon of filling onto the flat side of one cookie and top with another."
-   ]
+   ],
+   "photo": "photos/peanut-butter-sandwich-cookies.webp",
+   "credit": {
+    "by": "Arnold Gatilao",
+    "url": "https://www.flickr.com/photos/arndog/1303861293"
+   }
   },
   {
    "id": "gingerbread-cookies",
@@ -636,7 +647,6 @@
    "years": [
     2026
    ],
-   "art": "art/gingerbread.webp",
    "line": "Easy cut-outs from a pouch mix",
    "snippet": "It would not be a holiday cookie box without gingerbread, and nobody needs to know it started with a pouch. The mix brings the molasses and spice. You bring the cookie cutters.",
    "tip": "For gingersnaps, roll the dough into 1-inch balls, flatten them with a glass dipped in sugar, and bake 9 to 11 minutes.",
@@ -702,7 +712,6 @@
    "years": [
     2026
    ],
-   "art": "art/meringues.webp",
    "line": "Maple and cotton candy this year",
    "snippet": "Crisp on the outside and light as air, with nothing but egg whites, sugar and flavoring. This year’s boxes have maple and cotton candy. They finish drying in the oven with the heat off, so start them in the evening and they are ready by morning.",
    "tip": "Even a trace of yolk or grease keeps the whites from whipping. Start with a clean, dry bowl.",
@@ -777,7 +786,6 @@
    "years": [
     2026
    ],
-   "art": "art/buckeye.webp",
    "line": "Peanut butter centers dipped in chocolate",
    "snippet": "An Ohio favorite, named for the nut of the state tree, which they look just like. Sweet peanut butter centers get dipped in chocolate, with a little circle left bare on top. This makes a big batch, so clear some room in the freezer.",
    "tip": "Dip them straight from the freezer, while the centers are cold and firm.",
@@ -833,7 +841,12 @@
     "Shape into balls and freeze for at least an hour.",
     "Melt the chocolate and wax in a double boiler.",
     "Dip the cold balls and place them on a cookie sheet. Freeze until firm."
-   ]
+   ],
+   "photo": "photos/buckeyes.webp",
+   "credit": {
+    "by": "Steven Depolo",
+    "url": "https://www.flickr.com/photos/stevendepolo/5276364288"
+   }
   },
   {
    "id": "butterfinger-bites",
@@ -842,7 +855,6 @@
    "years": [
     2026
    ],
-   "art": "art/butterfinger-bites.webp",
    "line": "The secret ingredient is Cheez-Its",
    "snippet": "Yes, those are Cheez-Its. Crushed up with peanut butter and powdered sugar, then covered in chocolate, they turn into something a lot like the candy bar. Let people taste one before you tell them what is in it.",
    "tip": "",
@@ -898,7 +910,13 @@
     "Scoop into balls, or press into a sheet pan and pack it down. Refrigerate for 20 minutes.",
     "Melt the chocolate, then stir in the remaining peanut butter until combined.",
     "Spread the chocolate over the peanut butter mixture and refrigerate until firm."
-   ]
+   ],
+   "similar": true,
+   "photo": "photos/butterfinger-bites.webp",
+   "credit": {
+    "by": "jules",
+    "url": "https://www.flickr.com/photos/stone-soup/8547088561"
+   }
   },
   {
    "id": "twix-bites",
@@ -907,7 +925,6 @@
    "years": [
     2026
    ],
-   "art": "art/twix-bites.webp",
    "line": "Caramel on a vanilla wafer, dipped",
    "snippet": "Cookie, caramel and chocolate, just like the candy bar, with only three ingredients and no baking. The caramels soften in your hands, so this is a good one to make with company.",
    "tip": "",
@@ -948,7 +965,13 @@
     "Unwrap the caramels and soften them in your hands until pliable.",
     "Gently press each one onto the round side of a Nilla Wafer.",
     "Dip in the melted chocolate. Cool on a rack until the chocolate is firm."
-   ]
+   ],
+   "similar": true,
+   "photo": "photos/twix-bites.webp",
+   "credit": {
+    "by": "rore",
+    "url": "https://www.flickr.com/photos/rore/419861291"
+   }
   },
   {
    "id": "pretzel-rolo-turtles",
@@ -957,7 +980,6 @@
    "years": [
     2026
    ],
-   "art": "art/pretzel-turtle.webp",
    "line": "Salty, gooey and two minutes in the oven",
    "snippet": "Salty, sweet and gooey, and done in minutes. A Rolo melts onto a pretzel, and a pecan half gets pressed on top. Make as many as you like, because each one takes one of everything.",
    "tip": "",
@@ -1002,7 +1024,13 @@
     "Place one Rolo on each pretzel and bake for 2 minutes.",
     "Lightly press a pecan half into each melted Rolo.",
     "Refrigerate for 10 minutes, until the chocolate is firm."
-   ]
+   ],
+   "similar": true,
+   "photo": "photos/pretzel-rolo-turtles.webp",
+   "credit": {
+    "by": "Michel Ngilen",
+    "url": "https://www.flickr.com/photos/20179579@N00/3291376248"
+   }
   },
   {
    "id": "pecan-tassies",
@@ -1011,7 +1039,6 @@
    "years": [
     2026
    ],
-   "art": "art/pecan-tassies.webp",
    "line": "Pecan pies in two bites",
    "snippet": "Tiny pecan pies baked in a mini muffin tin. The cream cheese crust is tender and barely sweet, which leaves the brown sugar and pecan filling to do the talking.",
    "tip": "",
@@ -1098,7 +1125,6 @@
    "years": [
     2026
    ],
-   "art": "art/candied-pecans.webp",
    "line": "Cinnamon sugar crunch, low and slow",
    "snippet": "Crunchy, cinnamon-sweet and a little salty. A frothy egg white helps the sugar cling, and an hour in a low oven turns it into a crisp shell. Good by the handful, on a salad or tucked into a cookie box.",
    "tip": "",
@@ -1165,7 +1191,12 @@
     2026
    ],
    "line": "Recipe coming soon",
-   "soon": true
+   "soon": true,
+   "photo": "photos/praline-dreams.webp",
+   "credit": {
+    "by": "RBerteig",
+    "url": "https://www.flickr.com/photos/rberteig/3617490270/"
+   }
   }
  ]
 }
