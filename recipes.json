@@ -1,0 +1,1171 @@
+{
+ "book": {
+  "title": "Cookiefest Family Recipes",
+  "tagline": "Every cookie and candy in the box, and how to make it yourself.",
+  "by": "With love, Jay and family",
+  "year": 2026,
+  "note": "",
+  "suggestKey": ""
+ },
+ "recipes": [
+  {
+   "id": "raspberry-cheesecake-thumbprints",
+   "title": "Raspberry Cheesecake Thumbprint Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/raspberry-thumbprint.webp",
+   "line": "Cream cheese dough with a jam center",
+   "snippet": "All the good parts of raspberry cheesecake, small enough to eat in two bites. Cream cheese goes right into the dough, so it bakes up soft and a little tangy, and a spoonful of raspberry preserves fills the middle.",
+   "tip": "They are very soft when they come out of the oven, so give them the full 10 minutes before you move them.",
+   "facts": [
+    [
+     "Chill",
+     "45 minutes to 2 hours"
+    ],
+    [
+     "Bake",
+     "11 to 12 minutes at 375°F"
+    ],
+    [
+     "Cool",
+     "10 minutes on the pan"
+    ]
+   ],
+   "allergens": [
+    "Gluten",
+    "Dairy"
+   ],
+   "ingredients": [
+    [
+     8,
+     "oz",
+     "cream cheese, room temperature"
+    ],
+    [
+     1,
+     "cup",
+     "salted butter, room temperature"
+    ],
+    [
+     1,
+     "cup",
+     "granulated sugar"
+    ],
+    [
+     2.75,
+     "cup",
+     "all-purpose flour"
+    ],
+    [
+     0.25,
+     "cup",
+     "raspberry preserves"
+    ],
+    [
+     null,
+     "",
+     "Sparkling sugar, for rolling"
+    ]
+   ],
+   "steps": [
+    "Beat the cream cheese and butter until light and fluffy, scraping down the sides as needed.",
+    "Add the sugar and beat well.",
+    "Add the flour a little at a time on low, just until incorporated.",
+    "Cover the bowl with plastic wrap and refrigerate for at least 45 minutes and up to 2 hours.",
+    "Heat the oven to 375°F and line cookie sheets with parchment.",
+    "Form balls with a cookie scoop, roll them in sparkling sugar, and set them on the cookie sheets.",
+    "Lightly press your thumb into the center of each one and fill the dent with preserves.",
+    "Bake 11 to 12 minutes, until just golden at the edges.",
+    "Cool on the baking sheet for 10 full minutes, then very carefully move to a rack to cool completely."
+   ],
+   "photo": "photos/raspberry-cheesecake-thumbprints.webp",
+   "credit": {
+    "by": "Tracy Hunter",
+    "url": "https://www.flickr.com/photos/tracyhunter/5552984031"
+   }
+  },
+  {
+   "id": "chocolate-crackle-cookies",
+   "title": "Chocolate Crackle Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/chocolate-crackle.webp",
+   "line": "Fudgy, with a powdered sugar crust",
+   "snippet": "These look like little snowy mountains and taste close to a brownie. The dough is rolled in granulated sugar, then powdered sugar, and as it spreads in the oven the white coat cracks open to show the dark chocolate underneath.",
+   "tip": "Keep your hands wet while you roll. The dough is very sticky.",
+   "facts": [
+    [
+     "Chill",
+     "30 minutes to 1 hour"
+    ],
+    [
+     "Bake",
+     "12 minutes at 350°F"
+    ]
+   ],
+   "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     0.6666666666666666,
+     "cup",
+     "flour"
+    ],
+    [
+     0.3333333333333333,
+     "cup",
+     "cocoa powder"
+    ],
+    [
+     1,
+     "tsp",
+     "baking powder"
+    ],
+    [
+     0.5,
+     "tsp",
+     "salt"
+    ],
+    [
+     4,
+     "tbsp",
+     "butter, room temperature"
+    ],
+    [
+     0.75,
+     "cup",
+     "packed brown sugar"
+    ],
+    [
+     1,
+     "",
+     "egg|eggs"
+    ],
+    [
+     0.5,
+     "tsp",
+     "vanilla"
+    ],
+    [
+     4,
+     "oz",
+     "semisweet or bittersweet chocolate, melted and cooled"
+    ],
+    [
+     2,
+     "tbsp",
+     "milk"
+    ],
+    {
+     "heading": "For rolling"
+    },
+    [
+     0.25,
+     "cup",
+     "granulated sugar"
+    ],
+    [
+     0.25,
+     "cup",
+     "powdered sugar"
+    ]
+   ],
+   "steps": [
+    "Whisk the flour, cocoa powder, baking powder and salt in a medium bowl.",
+    "In a large bowl, beat the butter and brown sugar until fluffy. Scrape down the sides. Add the egg and vanilla and beat until combined.",
+    "Beat in the melted, cooled chocolate.",
+    "Add the flour mixture and milk and beat on low until just combined. Cover tightly with plastic wrap and refrigerate for 30 minutes to 1 hour.",
+    "Heat the oven to 350°F and line baking sheets with parchment. Put the granulated and powdered sugars in separate bowls.",
+    "Scoop rounded tablespoons of dough and roll into balls with wet hands. The dough will be very sticky.",
+    "Roll each ball in the granulated sugar, then in the powdered sugar. Place 2 inches apart.",
+    "Bake 12 minutes, until the surfaces crack. Cool 5 minutes, then move to a rack."
+   ],
+   "photo": "photos/chocolate-crackle-cookies.webp",
+   "credit": {
+    "by": "Ruth Hartnup",
+    "url": "https://www.flickr.com/photos/ruthanddave/6522799209"
+   }
+  },
+  {
+   "id": "peanut-butter-kisses",
+   "title": "Peanut Butter Kisses",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/peanut-butter-blossom.webp",
+   "line": "A chocolate kiss pressed in while warm",
+   "snippet": "The one that disappears first from any cookie tray. A soft peanut butter cookie comes out of the oven and gets a chocolate kiss pressed into the middle while it is still warm. Roll the dough in sprinkles first if you want them dressed up.",
+   "tip": "Unwrap the kisses before the cookies go in. You press them in 1 minute after baking.",
+   "facts": [
+    [
+     "Chill",
+     "1 hour"
+    ],
+    [
+     "Bake",
+     "8 minutes at 375°F"
+    ],
+    [
+     "Cool",
+     "5 minutes on the pan"
+    ]
+   ],
+   "allergens": [
+    "Peanuts",
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     1.25,
+     "cup",
+     "flour"
+    ],
+    [
+     0.5,
+     "tsp",
+     "baking soda"
+    ],
+    [
+     0.5,
+     "tsp",
+     "baking powder"
+    ],
+    [
+     0.5,
+     "tsp",
+     "salt"
+    ],
+    [
+     0.5,
+     "cup",
+     "butter, room temperature"
+    ],
+    [
+     0.75,
+     "cup",
+     "creamy peanut butter"
+    ],
+    [
+     0.5,
+     "cup",
+     "sugar"
+    ],
+    [
+     0.5,
+     "cup",
+     "packed brown sugar"
+    ],
+    [
+     1,
+     "",
+     "large egg|large eggs"
+    ],
+    [
+     1,
+     "tsp",
+     "vanilla"
+    ],
+    [
+     0.75,
+     "cup",
+     "nonpareil sprinkles (optional)"
+    ],
+    [
+     24,
+     "",
+     "Hershey’s Kisses, unwrapped"
+    ]
+   ],
+   "steps": [
+    "Whisk the flour, baking soda, baking powder and salt in a medium bowl.",
+    "With a mixer, beat the butter, peanut butter and both sugars until smooth and fluffy. Scrape down the bowl.",
+    "Add the egg and vanilla and beat until well combined. Scrape down the bowl again.",
+    "Add the flour mixture and beat on low until just combined. Cover with plastic wrap and refrigerate until firm, 1 hour.",
+    "Heat the oven to 375°F and line 2 baking sheets with parchment.",
+    "Roll rounded tablespoons of dough into balls. Roll the balls in sprinkles if you like.",
+    "Place 2 inches apart and bake 8 minutes.",
+    "Cool 1 minute, then lightly press a chocolate kiss into the center of each cookie. Cool on the baking sheet 5 minutes, then move to a rack."
+   ],
+   "photo": "photos/peanut-butter-kisses.webp",
+   "credit": {
+    "by": "Kathleen Franklin",
+    "url": "https://www.flickr.com/photos/kathycsus/4223476579"
+   }
+  },
+  {
+   "id": "chocolate-chip-cookies",
+   "title": "Chocolate Chip Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/chocolate-chip.webp",
+   "line": "With vanilla pudding mix in the dough",
+   "snippet": "The classic, with one small trick: a package of vanilla pudding mix creamed in with the butter and sugar, which helps keep the cookies soft. Use 12 ounces of chips for a balanced cookie, or all 18 if you are here for the chocolate.",
+   "tip": "",
+   "facts": [
+    [
+     "Bake",
+     "10 minutes at 350°F"
+    ]
+   ],
+   "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     1,
+     "cup",
+     "butter, softened"
+    ],
+    [
+     0.25,
+     "cup",
+     "sugar"
+    ],
+    [
+     0.75,
+     "cup",
+     "brown sugar"
+    ],
+    [
+     1,
+     "tsp",
+     "vanilla"
+    ],
+    [
+     1,
+     "",
+     "small package vanilla pudding mix|small packages vanilla pudding mix"
+    ],
+    [
+     2,
+     "",
+     "egg|eggs"
+    ],
+    [
+     [
+      12,
+      18
+     ],
+     "oz",
+     "chocolate chips"
+    ],
+    [
+     2.25,
+     "cup",
+     "flour"
+    ],
+    [
+     1,
+     "tsp",
+     "baking soda"
+    ]
+   ],
+   "steps": [
+    "Heat the oven to 350°F.",
+    "Cream together the butter, both sugars, vanilla and dry pudding mix.",
+    "Add the eggs.",
+    "Sift the flour and baking soda together, then add gradually to the creamed mixture.",
+    "Fold in the chocolate chips. The batter will be slightly stiff.",
+    "Scoop onto baking sheets and bake 10 minutes."
+   ],
+   "photo": "photos/chocolate-chip-cookies.webp",
+   "credit": {
+    "by": "Kimberly Vardeman",
+    "url": "https://www.flickr.com/photos/kimberlykv/4643536339"
+   }
+  },
+  {
+   "id": "red-velvet-sugar-cookies",
+   "title": "Snow Capped Red Velvet Sugar Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/red-velvet.webp",
+   "line": "Dipped in white chocolate snow",
+   "snippet": "Think of red velvet cake in cookie form: soft in the middle, a hint of cocoa, and that deep holiday red. One edge gets dipped in white chocolate so each cookie looks like it was left out in the snow. The snow cap and sprinkles are optional, but they are the best part.",
+   "tip": "For a chewy center, flatten the cookies with the back of a spatula while they are still warm.",
+   "facts": [
+    [
+     "Bake",
+     "9 minutes at 350°F"
+    ],
+    [
+     "Cool",
+     "10 minutes on the pan"
+    ]
+   ],
+   "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     0.5,
+     "cup",
+     "unsalted butter, room temperature"
+    ],
+    [
+     0.6666666666666666,
+     "cup",
+     "granulated sugar"
+    ],
+    [
+     0.3333333333333333,
+     "cup",
+     "packed light brown sugar"
+    ],
+    [
+     1,
+     "",
+     "large egg, room temperature|large eggs, room temperature"
+    ],
+    [
+     1,
+     "tsp",
+     "vanilla extract"
+    ],
+    [
+     1,
+     "tsp",
+     "red gel food coloring"
+    ],
+    [
+     1.75,
+     "cup",
+     "all-purpose flour"
+    ],
+    [
+     2,
+     "tsp",
+     "unsweetened cocoa powder"
+    ],
+    [
+     1,
+     "tsp",
+     "baking soda"
+    ],
+    [
+     0.5,
+     "tsp",
+     "fine salt"
+    ],
+    {
+     "heading": "Decorations (optional)"
+    },
+    [
+     0.25,
+     "cup",
+     "granulated sugar, for rolling"
+    ],
+    [
+     1,
+     "cup",
+     "good quality white chocolate chips, or chopped white chocolate"
+    ],
+    [
+     1,
+     "tbsp",
+     "nonpareil sprinkles"
+    ]
+   ],
+   "steps": [
+    "Heat the oven to 350°F and line cookie sheets with parchment or silicone mats.",
+    "Cream the butter, granulated sugar and brown sugar in a large bowl on medium-high until lighter in color, about 2 minutes.",
+    "Mix in the egg, vanilla and food coloring on medium until combined. Scrape down the sides of the bowl.",
+    "Mix in the flour, cocoa powder, baking soda and salt on low until combined. If it looks dry, keep mixing. The dough should be thick but scoopable.",
+    "Portion into balls with a cookie scoop. Roll in granulated sugar if you like.",
+    "Arrange 2 inches apart on the baking sheets. Bake 9 minutes, until the edges are set and the centers still look a little puffy.",
+    "Cool on the baking sheets for 10 minutes, then move to a wire rack to cool completely.",
+    {
+     "heading": "White chocolate snow cap"
+    },
+    "Melt the white chocolate and stir until smooth. Dip about a third of each fully cooled cookie into it. Add sprinkles along the edges if you like."
+   ]
+  },
+  {
+   "id": "peanut-butter-sandwich-cookies",
+   "title": "Peanut Butter Sandwich Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/peanut-butter-sandwich.webp",
+   "line": "Two cookies, peanut butter cream between",
+   "snippet": "Peanut butter on peanut butter. Two soft cookies hold a creamy filling that sits somewhere between frosting and spread. They are rich, so one goes a long way, at least in theory.",
+   "tip": "",
+   "facts": [
+    [
+     "Chill",
+     "About 2 hours"
+    ],
+    [
+     "Bake",
+     "8 to 10 minutes at 350°F"
+    ]
+   ],
+   "allergens": [
+    "Peanuts",
+    "Gluten",
+    "Dairy",
+    "Eggs"
+   ],
+   "ingredients": [
+    {
+     "heading": "Cookies"
+    },
+    [
+     1.3333333333333333,
+     "cup",
+     "flour"
+    ],
+    [
+     0.5,
+     "tsp",
+     "baking powder"
+    ],
+    [
+     0.5,
+     "tsp",
+     "baking soda"
+    ],
+    [
+     0.5,
+     "tsp",
+     "salt"
+    ],
+    [
+     0.5,
+     "cup",
+     "butter, room temperature"
+    ],
+    [
+     0.5,
+     "cup",
+     "sugar"
+    ],
+    [
+     0.5,
+     "cup",
+     "packed brown sugar"
+    ],
+    [
+     2,
+     "",
+     "egg|eggs"
+    ],
+    [
+     1,
+     "tsp",
+     "vanilla"
+    ],
+    [
+     1,
+     "cup",
+     "peanut butter"
+    ],
+    {
+     "heading": "Filling"
+    },
+    [
+     4,
+     "tbsp",
+     "butter, room temperature"
+    ],
+    [
+     0.5,
+     "cup",
+     "creamy peanut butter"
+    ],
+    [
+     1,
+     "cup",
+     "powdered sugar"
+    ],
+    [
+     3,
+     "tbsp",
+     "milk"
+    ],
+    [
+     null,
+     "",
+     "Pinch of salt"
+    ]
+   ],
+   "steps": [
+    {
+     "heading": "Cookies"
+    },
+    "Whisk the flour, baking powder, baking soda and salt in a medium bowl.",
+    "In a large bowl, beat the butter and both sugars until light and fluffy. Scrape down the sides. Beat in the eggs and vanilla, then the peanut butter.",
+    "Scrape down the bowl. Add the flour mixture and beat on low until just combined. Cover tightly and refrigerate until firm and scoopable, about 2 hours.",
+    "Heat the oven to 350°F and line 3 baking sheets with parchment. Drop rounded scoops 2 inches apart.",
+    "Bake 8 to 10 minutes, or until done. Cool 5 minutes on the baking sheet, then move to a rack.",
+    {
+     "heading": "Filling"
+    },
+    "Beat the butter and peanut butter on medium until combined, about 1 minute. Beat in the powdered sugar.",
+    "Add the milk and salt and beat until smooth and spreadable.",
+    "Once the cookies are fully cool, spread or pipe a heaping teaspoon of filling onto the flat side of one cookie and top with another."
+   ]
+  },
+  {
+   "id": "gingerbread-cookies",
+   "title": "Gingerbread Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/gingerbread.webp",
+   "line": "Easy cut-outs from a pouch mix",
+   "snippet": "It would not be a holiday cookie box without gingerbread, and nobody needs to know it started with a pouch. The mix brings the molasses and spice. You bring the cookie cutters.",
+   "tip": "For gingersnaps, roll the dough into 1-inch balls, flatten them with a glass dipped in sugar, and bake 9 to 11 minutes.",
+   "facts": [
+    [
+     "Bake",
+     "8 to 10 minutes at 375°F"
+    ],
+    [
+     "Cool",
+     "1 minute on the pan"
+    ]
+   ],
+   "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+   ],
+   "ingredients": [
+    [
+     1,
+     "",
+     "pouch (17.5 oz) Betty Crocker gingerbread cookie mix|pouches (17.5 oz each) Betty Crocker gingerbread cookie mix"
+    ],
+    [
+     0.5,
+     "cup",
+     "butter, softened but not melted"
+    ],
+    [
+     1,
+     "tbsp",
+     "water"
+    ],
+    [
+     1,
+     "",
+     "egg|eggs"
+    ],
+    [
+     null,
+     "",
+     "Flour, for rolling"
+    ]
+   ],
+   "steps": [
+    "Heat the oven to 375°F, or 350°F if your cookie sheet is nonstick.",
+    "Stir the cookie mix, softened butter, water and egg in a medium bowl until well blended.",
+    "Roll the dough ¼ inch thick on a lightly floured surface. If it is too sticky, cover and refrigerate it for 15 minutes first.",
+    "Cut with a 3-inch cookie cutter and place 2 inches apart on an ungreased cookie sheet.",
+    "Bake 8 to 10 minutes, until the edges are set. Cool 1 minute, then move to a rack to cool completely."
+   ],
+   "photo": "photos/gingerbread-cookies.webp",
+   "credit": {
+    "by": "BlueJules",
+    "url": "https://www.flickr.com/photos/bluejules/323605576"
+   }
+  },
+  {
+   "id": "meringues",
+   "title": "Meringues",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "art": "art/meringues.webp",
+   "line": "Maple and cotton candy this year",
+   "snippet": "Crisp on the outside and light as air, with nothing but egg whites, sugar and flavoring. This year’s boxes have maple and cotton candy. They finish drying in the oven with the heat off, so start them in the evening and they are ready by morning.",
+   "tip": "Even a trace of yolk or grease keeps the whites from whipping. Start with a clean, dry bowl.",
+   "facts": [
+    [
+     "Bake",
+     "1 hour at 225°F"
+    ],
+    [
+     "Rest",
+     "2 hours or overnight, oven off"
+    ]
+   ],
+   "allergens": [
+    "Eggs"
+   ],
+   "ingredients": [
+    [
+     4,
+     "",
+     "egg, whites only, room temperature|eggs, whites only, room temperature"
+    ],
+    [
+     1,
+     "cup",
+     "sugar"
+    ],
+    [
+     0.5,
+     "tsp",
+     "cream of tartar"
+    ],
+    [
+     0.5,
+     "tsp",
+     "flavoring"
+    ]
+   ],
+   "steps": [
+    "Make sure the eggs are at room temperature and the bowl is free of grease and moisture.",
+    "Separate the whites, with no yolk at all, or they won’t whip up.",
+    "Beat the whites until foamy. Beat in the sugar a little at a time until stiff, shiny peaks form.",
+    "Mix in the cream of tartar and flavoring.",
+    "Heat the oven to 225°F and line a baking sheet with parchment. Pipe or spoon the mixture onto it.",
+    "Bake for 1 hour. Turn off the oven and leave the meringues inside for at least 2 hours, or overnight."
+   ],
+   "photo": "photos/meringues.webp",
+   "credit": {
+    "by": "Paul Asman and Jill Lenoble",
+    "url": "https://www.flickr.com/photos/pauljill/4828227149"
+   }
+  },
+  {
+   "id": "sugar-cookies",
+   "title": "Sugar Cookies",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "line": "Recipe coming soon",
+   "soon": true,
+   "photo": "photos/sugar-cookies.webp",
+   "credit": {
+    "by": "Renee",
+    "url": "https://www.flickr.com/photos/7775971@N05/3189322633"
+   }
+  },
+  {
+   "id": "buckeyes",
+   "title": "Buckeyes",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "art": "art/buckeye.webp",
+   "line": "Peanut butter centers dipped in chocolate",
+   "snippet": "An Ohio favorite, named for the nut of the state tree, which they look just like. Sweet peanut butter centers get dipped in chocolate, with a little circle left bare on top. This makes a big batch, so clear some room in the freezer.",
+   "tip": "Dip them straight from the freezer, while the centers are cold and firm.",
+   "facts": [
+    [
+     "Freeze",
+     "At least 1 hour, then until firm"
+    ],
+    [
+     "Bake",
+     "No baking"
+    ]
+   ],
+   "allergens": [
+    "Peanuts",
+    "Dairy",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     1,
+     "lb",
+     "butter, softened"
+    ],
+    [
+     2,
+     "lb",
+     "peanut butter"
+    ],
+    [
+     3,
+     "lb",
+     "powdered sugar"
+    ],
+    [
+     1,
+     "tsp",
+     "vanilla"
+    ],
+    [
+     2,
+     "",
+     "large package milk chocolate chips|large packages milk chocolate chips"
+    ],
+    [
+     1,
+     "",
+     "square food-grade paraffin wax, shredded|squares food-grade paraffin wax, shredded"
+    ]
+   ],
+   "steps": [
+    "Combine the butter, peanut butter, powdered sugar and vanilla.",
+    "Shape into balls and freeze for at least an hour.",
+    "Melt the chocolate and wax in a double boiler.",
+    "Dip the cold balls and place them on a cookie sheet. Freeze until firm."
+   ]
+  },
+  {
+   "id": "butterfinger-bites",
+   "title": "Butterfinger Bites",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "art": "art/butterfinger-bites.webp",
+   "line": "The secret ingredient is Cheez-Its",
+   "snippet": "Yes, those are Cheez-Its. Crushed up with peanut butter and powdered sugar, then covered in chocolate, they turn into something a lot like the candy bar. Let people taste one before you tell them what is in it.",
+   "tip": "",
+   "facts": [
+    [
+     "Chill",
+     "20 minutes, then until firm"
+    ],
+    [
+     "Bake",
+     "No baking"
+    ]
+   ],
+   "allergens": [
+    "Peanuts",
+    "Gluten",
+    "Dairy",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     3,
+     "cup",
+     "Cheez-It crackers"
+    ],
+    [
+     0.25,
+     "cup",
+     "powdered sugar"
+    ],
+    [
+     0.5,
+     "cup",
+     "peanut butter"
+    ],
+    {
+     "heading": "Chocolate topping"
+    },
+    [
+     0.5,
+     "cup",
+     "meltable chocolate"
+    ],
+    [
+     2,
+     "tbsp",
+     "peanut butter"
+    ]
+   ],
+   "steps": [
+    "Crush the crackers.",
+    "Add the powdered sugar and mix on low until combined. Mix in the first amount of peanut butter.",
+    "Scoop into balls, or press into a sheet pan and pack it down. Refrigerate for 20 minutes.",
+    "Melt the chocolate, then stir in the remaining peanut butter until combined.",
+    "Spread the chocolate over the peanut butter mixture and refrigerate until firm."
+   ]
+  },
+  {
+   "id": "twix-bites",
+   "title": "Twix Bites",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "art": "art/twix-bites.webp",
+   "line": "Caramel on a vanilla wafer, dipped",
+   "snippet": "Cookie, caramel and chocolate, just like the candy bar, with only three ingredients and no baking. The caramels soften in your hands, so this is a good one to make with company.",
+   "tip": "",
+   "facts": [
+    [
+     "Makes",
+     "24"
+    ],
+    [
+     "Bake",
+     "No baking"
+    ]
+   ],
+   "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     24,
+     "",
+     "soft Werther’s caramels"
+    ],
+    [
+     24,
+     "",
+     "Nilla Wafers"
+    ],
+    [
+     2,
+     "cup",
+     "semisweet chocolate chips, melted"
+    ]
+   ],
+   "steps": [
+    "Unwrap the caramels and soften them in your hands until pliable.",
+    "Gently press each one onto the round side of a Nilla Wafer.",
+    "Dip in the melted chocolate. Cool on a rack until the chocolate is firm."
+   ]
+  },
+  {
+   "id": "pretzel-rolo-turtles",
+   "title": "Pretzel Rolo Turtles",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "art": "art/pretzel-turtle.webp",
+   "line": "Salty, gooey and two minutes in the oven",
+   "snippet": "Salty, sweet and gooey, and done in minutes. A Rolo melts onto a pretzel, and a pecan half gets pressed on top. Make as many as you like, because each one takes one of everything.",
+   "tip": "",
+   "facts": [
+    [
+     "Bake",
+     "2 minutes at 325°F"
+    ],
+    [
+     "Chill",
+     "10 minutes"
+    ]
+   ],
+   "allergens": [
+    "Tree nuts",
+    "Gluten",
+    "Dairy",
+    "Soy"
+   ],
+   "ingredients": [
+    {
+     "heading": "For each turtle"
+    },
+    [
+     null,
+     "",
+     "1 pretzel snap"
+    ],
+    [
+     null,
+     "",
+     "1 Rolo, unwrapped"
+    ],
+    [
+     null,
+     "",
+     "1 pecan half"
+    ]
+   ],
+   "steps": [
+    "Heat the oven to 325°F and line a baking sheet with parchment. Set out the pretzels in an even layer.",
+    "Place one Rolo on each pretzel and bake for 2 minutes.",
+    "Lightly press a pecan half into each melted Rolo.",
+    "Refrigerate for 10 minutes, until the chocolate is firm."
+   ]
+  },
+  {
+   "id": "pecan-tassies",
+   "title": "Pecan Tassies",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "art": "art/pecan-tassies.webp",
+   "line": "Pecan pies in two bites",
+   "snippet": "Tiny pecan pies baked in a mini muffin tin. The cream cheese crust is tender and barely sweet, which leaves the brown sugar and pecan filling to do the talking.",
+   "tip": "",
+   "facts": [
+    [
+     "Chill",
+     "30 minutes"
+    ],
+    [
+     "Bake",
+     "15 to 18 minutes at 350°F"
+    ]
+   ],
+   "allergens": [
+    "Tree nuts",
+    "Gluten",
+    "Dairy",
+    "Eggs"
+   ],
+   "ingredients": [
+    {
+     "heading": "Pastry"
+    },
+    [
+     0.5,
+     "cup",
+     "butter, room temperature"
+    ],
+    [
+     3,
+     "oz",
+     "cream cheese, room temperature"
+    ],
+    [
+     1.25,
+     "cup",
+     "flour"
+    ],
+    {
+     "heading": "Filling"
+    },
+    [
+     1,
+     "",
+     "egg, beaten|eggs, beaten"
+    ],
+    [
+     0.25,
+     "cup",
+     "brown sugar"
+    ],
+    [
+     1,
+     "tbsp",
+     "melted butter"
+    ],
+    [
+     0.5,
+     "tsp",
+     "vanilla"
+    ],
+    [
+     0.5,
+     "cup",
+     "chopped pecans"
+    ]
+   ],
+   "steps": [
+    "Mix the pastry ingredients as you would for pie crust. Chill 30 minutes.",
+    "Heat the oven to 350°F. Press the pastry into mini muffin tins.",
+    "Combine the filling ingredients and fill the unbaked shells half full.",
+    "Bake 15 to 18 minutes."
+   ],
+   "photo": "photos/pecan-tassies.webp",
+   "credit": {
+    "by": "Allie Cooper",
+    "url": "https://www.flickr.com/photos/a_cooper/2085191017"
+   }
+  },
+  {
+   "id": "candied-pecans",
+   "title": "Candied Pecans",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "art": "art/candied-pecans.webp",
+   "line": "Cinnamon sugar crunch, low and slow",
+   "snippet": "Crunchy, cinnamon-sweet and a little salty. A frothy egg white helps the sugar cling, and an hour in a low oven turns it into a crisp shell. Good by the handful, on a salad or tucked into a cookie box.",
+   "tip": "",
+   "facts": [
+    [
+     "Bake",
+     "1 hour at 225°F"
+    ]
+   ],
+   "allergens": [
+    "Tree nuts",
+    "Eggs"
+   ],
+   "ingredients": [
+    [
+     1,
+     "",
+     "egg white|egg whites"
+    ],
+    [
+     1,
+     "tsp",
+     "water"
+    ],
+    [
+     1,
+     "tsp",
+     "cinnamon"
+    ],
+    [
+     1,
+     "tsp",
+     "salt"
+    ],
+    [
+     0.5,
+     "cup",
+     "sugar"
+    ],
+    [
+     1,
+     "lb",
+     "pecans"
+    ]
+   ],
+   "steps": [
+    "Heat the oven to 225°F and lightly grease a baking sheet.",
+    "Beat the egg white and water until frothy. Set aside.",
+    "Combine the cinnamon, sugar and salt in a plastic bag.",
+    "Soak the nuts in the egg white mixture, then shake them in the bag.",
+    "Spread on the baking sheet and bake for 1 hour, stirring occasionally."
+   ],
+   "photo": "photos/candied-pecans.webp",
+   "credit": {
+    "by": "@joefoodie",
+    "url": "https://www.flickr.com/photos/montage_man/4228874891"
+   }
+  },
+  {
+   "id": "praline-dreams",
+   "title": "Aunt Sally’s Praline Dreams",
+   "type": "Candies and small bites",
+   "years": [
+    2026
+   ],
+   "line": "Recipe coming soon",
+   "soon": true
+  }
+ ]
+}
