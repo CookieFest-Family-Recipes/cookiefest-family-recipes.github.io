@@ -40,9 +40,9 @@ const spread = (left, right, n) => `<div class="pg left"><div class="in">${left}
 function cover() {
   const [first, ...rest] = book.title.split(' ');
   return `<header class="cover"><img class="garland" src="art/garland.webp" alt="" width="1440" height="348">
-    <div class="words"><h1>${esc(first)} <span>${esc(rest.join(' '))}</span></h1>${rule}<p>${esc(book.tagline)}</p>
-      <a class="btn" href="#contents">Open the cookbook</a><p class="by">${esc(book.by)}</p></div>
-    <div class="pile"><figure><img src="${esc(book.cover.photo)}" alt="A box packed with homemade Christmas cookies and candies" width="900" height="900">${credit(book.cover)}</figure></div></header>`;
+    <div class="words"><h1>${esc(first)} <span>${esc(rest.join(' '))}</span></h1><p>${esc(book.tagline)}</p>
+      <a class="btn" href="#contents">Open the cookbook</a>${rule}<p class="by">${esc(book.by)}</p></div>
+    <div class="pile n${book.cover.length}">${book.cover.map(src => `<img src="${esc(src)}" alt="" width="1200" height="800">`).join('')}</div></header>`;
 }
 function matches(r) {
   const text = [r.title, r.line, r.snippet, ...(r.ingredients || []).map(i => i[2] || '')].join(' ').toLowerCase();

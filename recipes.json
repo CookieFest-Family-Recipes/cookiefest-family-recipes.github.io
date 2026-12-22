@@ -2,17 +2,15 @@
  "book": {
   "title": "Cookiefest Family Recipes",
   "tagline": "Every cookie and candy in the box, and how to make it yourself.",
-  "by": "With love, Jay and family",
+  "by": "With love,\nJay, Sherry, Robert, Keller, and Alayna",
   "year": 2026,
   "note": "",
   "suggestKey": "",
-  "cover": {
-   "photo": "photos/cover.webp",
-   "credit": {
-    "by": "Ruth Hartnup",
-    "url": "https://www.flickr.com/photos/ruthanddave/6522804345"
-   }
-  }
+  "cover": [
+   "photos/red-velvet-sugar-cookies.webp?v=3",
+   "photos/raspberry-cheesecake-thumbprints.webp?v=3",
+   "photos/pretzel-rolo-turtles.webp?v=3"
+  ]
  },
  "recipes": [
   {
