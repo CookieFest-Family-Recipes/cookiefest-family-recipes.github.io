@@ -685,11 +685,7 @@
     "Cut with a 3-inch cookie cutter and place 2 inches apart on an ungreased cookie sheet.",
     "Bake 8 to 10 minutes, until the edges are set. Cool 1 minute, then move to a rack to cool completely."
    ],
-   "photo": "photos/gingerbread-cookies.webp",
-   "credit": {
-    "by": "BlueJules",
-    "url": "https://www.flickr.com/photos/bluejules/323605576"
-   }
+   "photo": "photos/gingerbread-cookies.webp?v=2"
   },
   {
    "id": "meringues",
@@ -749,6 +745,71 @@
     "by": "Paul Asman and Jill Lenoble",
     "url": "https://www.flickr.com/photos/pauljill/4828227149"
    }
+  },
+  {
+   "id": "praline-dreams",
+   "title": "Aunt Sally’s Praline Dreams",
+   "type": "Cookies",
+   "years": [
+    2026
+   ],
+   "line": "Buttery, soft and full of pecans",
+   "photo": "photos/praline-dreams.webp?v=2",
+   "snippet": "Pecan cookies that taste like you worked much harder than you did. Yellow cake mix and vanilla pudding do most of the job, and mayonnaise takes the place of eggs and oil to keep them tender. You only need one bowl and a fork.",
+   "tip": "The cake mix and pudding both go in dry, straight from the box. Don’t make the pudding first.",
+   "facts": [
+    [
+     "Size",
+     "1 inch balls"
+    ],
+    [
+     "Bake",
+     "13 to 14 minutes at 350°F"
+    ]
+   ],
+   "allergens": [
+    "Tree nuts",
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Soy"
+   ],
+   "ingredients": [
+    [
+     1,
+     "",
+     "box regular yellow cake mix|boxes regular yellow cake mix"
+    ],
+    [
+     2,
+     "",
+     "small package Jell-O instant vanilla pudding mix|small packages Jell-O instant vanilla pudding mix"
+    ],
+    [
+     1.5,
+     "cup",
+     "finely chopped pecans"
+    ],
+    [
+     1,
+     "cup",
+     "mayonnaise"
+    ],
+    [
+     4,
+     "tbsp",
+     "butter or margarine"
+    ]
+   ],
+   "steps": [
+    "Heat the oven to 350°F.",
+    "Melt the butter and let it cool.",
+    "Stir the dry cake mix, dry pudding mix and pecans together in a large bowl.",
+    "Add the mayonnaise and melted butter and mix until it all comes together.",
+    "Roll into 1 inch balls. Place on an ungreased cookie sheet and flatten each one with a fork.",
+    "Bake 13 to 14 minutes.",
+    "Cool in the pan, then move to paper towels before storing."
+   ]
   },
   {
    "id": "sugar-cookies",
@@ -1148,21 +1209,6 @@
    "credit": {
     "by": "@joefoodie",
     "url": "https://www.flickr.com/photos/montage_man/4228874891"
-   }
-  },
-  {
-   "id": "praline-dreams",
-   "title": "Aunt Sally’s Praline Dreams",
-   "type": "Candies and small bites",
-   "years": [
-    2026
-   ],
-   "line": "Recipe coming soon",
-   "soon": true,
-   "photo": "photos/praline-dreams.webp",
-   "credit": {
-    "by": "RBerteig",
-    "url": "https://www.flickr.com/photos/rberteig/3617490270/"
    }
   }
  ]
