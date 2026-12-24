@@ -100,8 +100,8 @@ button,input,textarea{font:inherit;color:inherit}
 .lead{font-style:italic;font-size:21px;margin-bottom:8px}
 h3{font-style:italic;font-size:27px;padding:10px 0 4px;border-bottom:1px solid var(--red)}
 .toc{list-style:none;margin:0;padding:0}
-.toc a{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;padding:6px 0;text-decoration:none}
-.toc img{width:64px;height:48px;object-fit:cover;border:2px solid #fff9ea;outline:1px solid var(--line)}
+.toc a{display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:center;padding:6px 0;text-decoration:none}
+.toc img{width:90px;height:60px;object-fit:cover;border:2px solid #fff9ea;outline:1px solid var(--line)}
 .toc img.drawn{border:0;outline:0;object-fit:contain;height:56px}
 .toc b{display:flex;align-items:baseline;font-weight:600;font-size:20px;line-height:1.15}
 .toc b i{font-style:normal}.toc b::after{content:"";order:1;flex:1;min-width:14px;border-bottom:2px dotted var(--soft);margin:0 6px}
@@ -150,7 +150,7 @@ figcaption{font-size:14px;color:var(--soft);text-align:right;margin-top:5px;line
  .left .in>figure{margin-bottom:10px}
  .ing{columns:2;column-gap:28px}.ing li{break-inside:avoid}
  .ing .head{column-span:all}
- .toc a{padding:3px 0}
+ .toc a{padding:2px 0;grid-template-columns:75px 1fr}.toc img{width:75px;height:50px}
  .long .left figure{float:left;width:38%;margin:2px 22px 8px 0}
  .long .left figure img{height:auto;aspect-ratio:4/3}
  .long figcaption{text-align:left}

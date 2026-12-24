@@ -7,9 +7,9 @@
   "note": "",
   "suggestKey": "",
   "cover": [
-   "photos/red-velvet-sugar-cookies.webp?v=3",
-   "photos/raspberry-cheesecake-thumbprints.webp?v=3",
-   "photos/pretzel-rolo-turtles.webp?v=3"
+   "photos/red-velvet-sugar-cookies.webp?v=4",
+   "photos/raspberry-cheesecake-thumbprints.webp?v=4",
+   "photos/pretzel-rolo-turtles.webp?v=4"
   ]
  },
  "recipes": [
@@ -84,7 +84,7 @@
     "Bake 11 to 12 minutes, until just golden at the edges.",
     "Cool on the baking sheet for 10 full minutes, then very carefully move to a rack to cool completely."
    ],
-   "photo": "photos/raspberry-cheesecake-thumbprints.webp?v=3"
+   "photo": "photos/raspberry-cheesecake-thumbprints.webp?v=4"
   },
   {
    "id": "chocolate-crackle-cookies",
@@ -187,7 +187,7 @@
     "Roll each ball in the granulated sugar, then in the powdered sugar. Place 2 inches apart.",
     "Bake 12 minutes, until the surfaces crack. Cool 5 minutes, then move to a rack."
    ],
-   "photo": "photos/chocolate-crackle-cookies.webp",
+   "photo": "photos/chocolate-crackle-cookies.webp?v=4",
    "credit": {
     "by": "Ruth Hartnup",
     "url": "https://www.flickr.com/photos/ruthanddave/6522799209"
@@ -296,7 +296,7 @@
     "Place 2 inches apart and bake 8 minutes.",
     "Cool 1 minute, then lightly press a chocolate kiss into the center of each cookie. Cool on the baking sheet 5 minutes, then move to a rack."
    ],
-   "photo": "photos/peanut-butter-kisses.webp",
+   "photo": "photos/peanut-butter-kisses.webp?v=4",
    "credit": {
     "by": "Kathleen Franklin",
     "url": "https://www.flickr.com/photos/kathycsus/4223476579"
@@ -382,7 +382,7 @@
     "Fold in the chocolate chips. The batter will be slightly stiff.",
     "Scoop onto baking sheets and bake 10 minutes."
    ],
-   "photo": "photos/chocolate-chip-cookies.webp",
+   "photo": "photos/chocolate-chip-cookies.webp?v=4",
    "credit": {
     "by": "Kimberly Vardeman",
     "url": "https://www.flickr.com/photos/kimberlykv/4643536339"
@@ -497,7 +497,7 @@
     },
     "Melt the white chocolate and stir until smooth. Dip about a third of each fully cooled cookie into it. Add sprinkles along the edges if you like."
    ],
-   "photo": "photos/red-velvet-sugar-cookies.webp?v=3"
+   "photo": "photos/red-velvet-sugar-cookies.webp?v=4"
   },
   {
    "id": "peanut-butter-sandwich-cookies",
@@ -624,7 +624,7 @@
     "Add the milk and salt and beat until smooth and spreadable.",
     "Once the cookies are fully cool, spread or pipe a heaping teaspoon of filling onto the flat side of one cookie and top with another."
    ],
-   "photo": "photos/peanut-butter-sandwich-cookies.webp?v=3"
+   "photo": "photos/peanut-butter-sandwich-cookies.webp?v=4"
   },
   {
    "id": "gingerbread-cookies",
@@ -685,7 +685,7 @@
     "Cut with a 3-inch cookie cutter and place 2 inches apart on an ungreased cookie sheet.",
     "Bake 8 to 10 minutes, until the edges are set. Cool 1 minute, then move to a rack to cool completely."
    ],
-   "photo": "photos/gingerbread-cookies.webp?v=2"
+   "photo": "photos/gingerbread-cookies.webp?v=4"
   },
   {
    "id": "meringues",
@@ -740,7 +740,7 @@
     "Heat the oven to 225°F and line a baking sheet with parchment. Pipe or spoon the mixture onto it.",
     "Bake for 1 hour. Turn off the oven and leave the meringues inside for at least 2 hours, or overnight."
    ],
-   "photo": "photos/meringues.webp",
+   "photo": "photos/meringues.webp?v=4",
    "credit": {
     "by": "Paul Asman and Jill Lenoble",
     "url": "https://www.flickr.com/photos/pauljill/4828227149"
@@ -754,7 +754,7 @@
     2026
    ],
    "line": "Buttery, soft and full of pecans",
-   "photo": "photos/praline-dreams.webp?v=2",
+   "photo": "photos/praline-dreams.webp?v=4",
    "snippet": "Pecan cookies that taste like you worked much harder than you did. Yellow cake mix and vanilla pudding do most of the job, and mayonnaise takes the place of eggs and oil to keep them tender. You only need one bowl and a fork.",
    "tip": "The cake mix and pudding both go in dry, straight from the box. Don’t make the pudding first.",
    "facts": [
@@ -820,7 +820,7 @@
    ],
    "line": "Recipe coming soon",
    "soon": true,
-   "photo": "photos/sugar-cookies.webp",
+   "photo": "photos/sugar-cookies.webp?v=4",
    "credit": {
     "by": "Renee",
     "url": "https://www.flickr.com/photos/7775971@N05/3189322633"
@@ -889,7 +889,7 @@
     "Melt the chocolate and wax in a double boiler.",
     "Dip the cold balls and place them on a cookie sheet. Freeze until firm."
    ],
-   "photo": "photos/buckeyes.webp?v=3"
+   "photo": "photos/buckeyes.webp?v=4"
   },
   {
    "id": "butterfinger-bites",
@@ -954,7 +954,7 @@
     "Melt the chocolate, then stir in the remaining peanut butter until combined.",
     "Spread the chocolate over the peanut butter mixture and refrigerate until firm."
    ],
-   "photo": "photos/butterfinger-bites.webp?v=3"
+   "photo": "photos/butterfinger-bites.webp?v=4"
   },
   {
    "id": "twix-bites",
@@ -1004,7 +1004,7 @@
     "Gently press each one onto the round side of a Nilla Wafer.",
     "Dip in the melted chocolate. Cool on a rack until the chocolate is firm."
    ],
-   "photo": "photos/twix-bites.webp?v=3"
+   "photo": "photos/twix-bites.webp?v=4"
   },
   {
    "id": "pretzel-rolo-turtles",
@@ -1058,7 +1058,7 @@
     "Lightly press a pecan half into each melted Rolo.",
     "Refrigerate for 10 minutes, until the chocolate is firm."
    ],
-   "photo": "photos/pretzel-rolo-turtles.webp?v=3"
+   "photo": "photos/pretzel-rolo-turtles.webp?v=4"
   },
   {
    "id": "pecan-tassies",
@@ -1140,7 +1140,7 @@
     "Combine the filling ingredients and fill the unbaked shells half full.",
     "Bake 15 to 18 minutes."
    ],
-   "photo": "photos/pecan-tassies.webp",
+   "photo": "photos/pecan-tassies.webp?v=4",
    "credit": {
     "by": "Allie Cooper",
     "url": "https://www.flickr.com/photos/a_cooper/2085191017"
@@ -1205,7 +1205,7 @@
     "Soak the nuts in the egg white mixture, then shake them in the bag.",
     "Spread on the baking sheet and bake for 1 hour, stirring occasionally."
    ],
-   "photo": "photos/candied-pecans.webp",
+   "photo": "photos/candied-pecans.webp?v=4",
    "credit": {
     "by": "@joefoodie",
     "url": "https://www.flickr.com/photos/montage_man/4228874891"
