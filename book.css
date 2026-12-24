@@ -1,0 +1,67 @@
+@font-face{font-family:Playball;src:url(fonts/playball.woff2) format("woff2")}
+@font-face{font-family:Crimson;src:url(fonts/crimson.woff2) format("woff2");font-weight:200 900}
+@font-face{font-family:Crimson;src:url(fonts/crimson-italic.woff2) format("woff2");font-weight:200 900;font-style:italic}
+@page{size:letter;margin:0}
+:root{--red:#8b0f16;--ink:#24150d;--soft:#694b35;--line:#d9bd92;color-scheme:light}
+*{box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{margin:0;background:#1f5236;color:var(--ink);font:12.5pt/1.36 Crimson,Georgia,serif}
+h1,h2,h3,p,ul,ol{margin:0;padding:0;font-weight:400}ul,ol{list-style:none}img{display:block}
+h1,h2,h3{color:var(--red);font-family:Playball,cursive;line-height:1.08}
+#bar{position:sticky;top:0;z-index:2;display:flex;gap:12px;justify-content:center;padding:10px;background:#142f24}
+#bar a,#bar button{font:600 18px Crimson,Georgia,serif;min-height:46px;display:flex;align-items:center;padding:4px 20px;border:1px solid var(--line);border-radius:6px;background:var(--red);color:#fbeed3;text-decoration:none;cursor:pointer}
+#book>p{color:#fbeed3;text-align:center;padding:40px}
+
+.sheet{position:relative;width:8.5in;height:11in;margin:24px auto;background:#fff;overflow:hidden;break-after:page;break-inside:avoid}
+.sheet:last-child{break-after:auto}
+.in{position:absolute;inset:.85in .9in .95in}
+.sheet:not(.cover)::before{content:"";position:absolute;inset:.5in;border:3px double var(--red)}
+footer{position:absolute;bottom:.6in;left:0;right:0;text-align:center;font-style:italic;color:var(--red)}
+.rule{width:3.3in;margin:.1in auto .14in}
+
+/* covers */
+.cover{background:#1f5236 url(art/plaid.webp) 0 0/1.46in}
+.cover .in{inset:.55in}
+.card{position:relative;height:100%;border:.45in solid transparent;border-image:url(art/frame.svg) 38 fill;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.garland{position:absolute;top:-.62in;left:50%;width:6.7in;transform:translateX(-50%)}
+.cover h1{font-size:78pt;margin-top:.75in}.cover h1 span{display:block;font-size:.58em;margin-top:.08in}
+.tag{font-style:italic;font-size:17pt;max-width:4.6in;margin-top:.14in}
+.pile{position:relative;width:5.4in;height:4.05in;margin:.22in 0 .16in}
+.pile img{position:absolute;width:3in;height:2in;object-fit:cover;border:solid #fff9ea;border-width:.09in .09in .17in;outline:1px solid #c9ac7c}
+.pile img:nth-child(1){left:0;top:.18in;transform:rotate(-6deg)}
+.pile img:nth-child(2){right:0;top:.75in;transform:rotate(5deg)}
+.pile img:nth-child(3){left:.55in;bottom:.05in;transform:rotate(-2deg)}
+.pile img:only-child{width:4in;height:4in;left:.7in;top:0;transform:none}
+.by{font-family:Playball,cursive;color:var(--red);font-size:20pt;line-height:1.2;white-space:pre-line}
+.year{color:var(--soft);font-size:14pt;margin-top:.05in}
+.back h2{font-size:46pt}.back .tag{font-size:16pt}.qr{width:1.7in;margin:.35in 0 .12in}.web{font-size:14pt;margin-bottom:.5in}
+
+/* contents */
+.contents h2,.recipe h2{text-align:center;font-size:36pt}.recipe h2.wide{font-size:27pt;white-space:nowrap}
+.contents h3{font-size:22pt;margin:.2in 0 .06in;border-bottom:1px solid var(--red);padding-bottom:.04in}
+.contents li{display:flex;align-items:baseline;font-size:14.5pt;line-height:1.62}.contents li b{font-weight:500}
+.contents li i{flex:1;border-bottom:2px dotted var(--soft);margin:0 .08in}
+.owner{position:absolute;bottom:.15in;left:0;right:0;display:flex;font-style:italic;font-size:15pt;align-items:baseline}.owner i{flex:1;border-bottom:1px solid var(--soft);margin-left:.1in}
+
+/* a recipe */
+.recipe .in{display:flex;flex-direction:column;font-size:var(--size,12.5pt)}
+.recipe .in>*{flex:none}
+.kind{text-align:center;font-style:italic;color:var(--soft)}
+.photo{width:var(--photo,5.3in);aspect-ratio:3/2;object-fit:cover;margin:.1in auto .13in;border:.07in solid #fff;outline:1px solid #c9ac7c}
+.intro{font-style:italic;text-align:center;max-width:6in;margin:0 auto;text-wrap:pretty}
+.facts{display:flex;justify-content:center;flex-wrap:wrap;gap:0 .3in;margin:.09in 0 .12in;padding:.05in 0;border-block:1px solid var(--line)}.facts i{color:var(--soft)}
+.cols{display:grid;grid-template-columns:2.35in 1fr;gap:.3in}
+.cols h3{font-size:1.7em;margin-bottom:.05in}
+.cols ul li{padding:.02in 0 .02in .13in;text-indent:-.13in;line-height:1.25}
+.cols ol{counter-reset:s}.cols ol li:not(.head){counter-increment:s;display:grid;grid-template-columns:.25in 1fr;margin-bottom:.05in;line-height:1.3}
+.cols ol li:not(.head)::before{content:counter(s) ".";color:var(--red);font-weight:600}
+.cols li.head{font-style:italic;font-weight:600;color:var(--red);padding:.05in 0 .02in;text-indent:0}.cols li.head:first-child{padding-top:0}
+.tip{margin-top:.08in;padding:.05in .12in;border:1px solid #24492f}
+.warn{margin-top:.08in;font-size:.88em;color:var(--soft)}
+/* a long recipe: photo beside the intro */
+.side .top{display:grid;grid-template-columns:auto 1fr;gap:.25in;align-items:center;margin:.1in 0 .12in}
+.side .photo{margin:0}.side .intro{text-align:left}.side .facts{display:block;margin:.08in 0 0;padding-bottom:0;border-bottom:0}.side .facts span{display:block}
+/* ruled lines for handwriting fill whatever is left of the page */
+.recipe .in>.lines{flex:1 1 0;min-height:0;overflow:hidden;margin-top:.1in;background:repeating-linear-gradient(#fff0 0 calc(.32in - 1.5px),var(--line) calc(.32in - 1.5px) .32in)}
+.lines p{font-style:italic;color:var(--soft);line-height:.32in}
+
+@media print{body{background:none}#bar{display:none}.sheet{margin:0}}
